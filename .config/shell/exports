@@ -83,3 +83,5 @@ export NODE_REPL_HISTORY="${HISTDIR:-${HOME}}/.node_history";
 export NODE_REPL_HISTORY_SIZE='32768';
 # Use sloppy mode by default, matching web browsers.
 export NODE_REPL_MODE='sloppy';
+
+export CLAUDE_CODE_DISABLE_AUTO_MEMORY=1
