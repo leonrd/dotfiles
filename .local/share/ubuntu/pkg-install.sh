@@ -115,6 +115,9 @@ uv python install --default
 echo "Installing n and node lts via n-install"
 curl -L https://bit.ly/n-install | bash -s -- -y -n
 
+echo "Installing lazygit"
+curl -fsSL https://raw.githubusercontent.com/jesseduffield/lazygit/HEAD/install.sh | sh
+
 echo "Installing kitty"
 curl -L https://sw.kovidgoyal.net/kitty/installer.sh | sh /dev/stdin
 # Create symbolic links to add kitty and kitten to PATH (assuming "${HOME}"/.local/bin is in

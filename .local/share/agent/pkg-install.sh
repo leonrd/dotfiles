@@ -58,6 +58,9 @@ echo "Installing n and node lts via n-install"
 curl -L https://bit.ly/n-install | bash -s -- -y -n
 npm config set allow-scripts=tilth,yarn,esbuild,@google/genai,protobufjs --location=user
 
+echo "Installing lazygit"
+curl -fsSL https://raw.githubusercontent.com/jesseduffield/lazygit/HEAD/install.sh | sh
+
 echo "Install herdr"
 curl -fsSL https://herdr.dev/install.sh | sh
 
