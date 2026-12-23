@@ -90,8 +90,6 @@ uv python install --default
 
 echo "Installing n and node lts via n-install"
 curl -L https://bit.ly/n-install | bash -s -- -y -n
-echo "Installing yarn"
-npm install -g yarn
 
 echo "Installing kitty"
 curl -L https://sw.kovidgoyal.net/kitty/installer.sh | sh /dev/stdin

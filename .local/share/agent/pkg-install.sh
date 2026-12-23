@@ -56,8 +56,6 @@ uv python install --default
 
 echo "Installing n and node lts via n-install"
 curl -L https://bit.ly/n-install | bash -s -- -y -n
-echo "Installing yarn"
-npm install -g yarn
 npm config set allow-scripts=tilth,yarn,esbuild,@google/genai,protobufjs --location=user
 
 echo "Install herdr"
