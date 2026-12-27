@@ -63,6 +63,9 @@ export BREW_PREFIX=$(brew --prefix)
 echo "Installing packages from Brewfile"
 brew bundle install --file "${__dir}/Brewfile"
 
+echo "Installing vim plugins"
+vim -es -u ~/.vimrc -i NONE -c "PlugInstall" -c "qa"
+
 echo "Installing zsh plugins"
 ZSH_CUSTOM="${ZSH_CUSTOM:-${ZSH:-${HOME}/.oh-my-zsh}/custom}"
 git clone https://github.com/zsh-users/zsh-completions "${ZSH_CUSTOM}/plugins/zsh-completions"
