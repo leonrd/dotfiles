@@ -63,7 +63,7 @@ sudo apt-get install -y --no-install-recommends \
 	gh
 
 # Install git-delta
-GIT_DELTA_VERSION=0.18.2 \
+GIT_DELTA_VERSION=0.25.0 \
   && ARCH=$(dpkg --print-architecture) \
 	&& wget -q -O /tmp/git-delta.deb \
 		"https://github.com/dandavison/delta/releases/download/${GIT_DELTA_VERSION}/git-delta_${GIT_DELTA_VERSION}_${ARCH}.deb" \
