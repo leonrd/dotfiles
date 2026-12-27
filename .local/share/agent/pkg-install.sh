@@ -75,9 +75,11 @@ curl -fsSL https://herdr.dev/install.sh | sh
 
 echo "Installing pi + extensions"
 curl -fsSL https://pi.dev/install.sh | sh
-pi install https://github.com/earendil-works/pi-claude-code
+pi install npm:pi-smart-fetch
+pi install npm:pi-smart-web-search
 pi install npm:pi-llama-reasoning
 pi install npm:@foliox/transparent-compact-pi
+pi install https://github.com/earendil-works/pi-claude-code
 npx skills add jahala/tilth
 
 echo "Installing Claude Code"
