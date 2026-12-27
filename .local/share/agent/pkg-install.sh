@@ -61,29 +61,27 @@ echo "Installing n and node lts via n-install"
 curl -L https://bit.ly/n-install | bash -s -- -y -n
 npm config set allow-scripts=tilth,yarn,esbuild,@google/genai,protobufjs --location=user
 
+echo "Installing Cargo"
+curl https://sh.rustup.rs -sSf | sh
+
+echo "Installing tilth"
+cargo install tilth
+
 echo "Installing lazygit"
 curl -fsSL https://raw.githubusercontent.com/jesseduffield/lazygit/HEAD/install.sh | sh
 
-echo "Install herdr"
+echo "Installing herdr"
 curl -fsSL https://herdr.dev/install.sh | sh
 
-echo "Install pi"
+echo "Installing pi + extensions"
 curl -fsSL https://pi.dev/install.sh | sh
-pi install npm:pi-smart-fetch
-pi install npm:pi-smart-web-search
-pi install npm:@plannotator/pi-extension
-npm install -g --allow-scripts=tilth tilth
-tilth install pi --edit
+pi install https://github.com/earendil-works/pi-claude-code
+pi install npm:pi-llama-reasoning
+pi install npm:@foliox/transparent-compact-pi
 npx skills add jahala/tilth
 
-# echo "Installing Claude Code"
-# curl -fsSL https://claude.ai/install.sh | bash -s stable
-
-# echo "Installing Codex CLI"
-# npm install -g @openai/codex
-
-# echo "Installing OpenCode"
-# npm install -g opencode-ai
+echo "Installing Claude Code"
+curl -fsSL https://claude.ai/install.sh | bash -s stable
 
 echo "Done. Reloading SHELL"
 SHELL=$(which zsh)
